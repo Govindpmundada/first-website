@@ -1,0 +1,609 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Govind Mundada | India–Japan Business Consulting</title>
+    <!-- Google Fonts for professional typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;700&family=Plus+Jakarta+Sans:wght@300;400;600;800&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --primary: #0F172A; /* Deep slate corporate primary */
+            --accent-red: #BC1B21; /* Crimson red accent */
+            --accent-blue: #1E3A8A; /* Trust blue */
+            --text-dark: #1E293B;
+            --text-light: #64748B;
+            --bg-light: #F8FAFC;
+            --white: #FFFFFF;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Plus Jakarta Sans', 'Noto Sans JP', sans-serif;
+            color: var(--text-dark);
+            background-color: var(--bg-light);
+            line-height: 1.6;
+        }
+
+        /* Container helper */
+        .container {
+            max-width: 1140px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        /* Navigation */
+        nav {
+            background: var(--white);
+            border-bottom: 1px solid #E2E8F0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            padding: 20px 0;
+        }
+
+        .nav-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-weight: 800;
+            font-size: 1.25rem;
+            color: var(--primary);
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .logo span {
+            color: var(--accent-red);
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--text-dark);
+            font-weight: 600;
+            margin-left: 24px;
+            font-size: 0.95rem;
+            transition: color 0.2s ease;
+        }
+
+        .nav-links a:hover {
+            color: var(--accent-red);
+        }
+
+        .nav-cta {
+            background-color: var(--primary);
+            color: var(--white) !important;
+            padding: 10px 20px;
+            border-radius: 4px;
+            transition: background-color 0.2s ease !important;
+        }
+
+        .nav-cta:hover {
+            background-color: var(--accent-red) !important;
+        }
+
+        /* Hero Section */
+        header {
+            background: radial-gradient(circle at top right, rgba(188, 27, 33, 0.05), transparent), var(--white);
+            padding: 100px 0 120px 0;
+            border-bottom: 1px solid #E2E8F0;
+        }
+
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 1.2fr 0.8fr;
+            gap: 60px;
+            align-items: center;
+        }
+
+        .badge {
+            background-color: rgba(188, 27, 33, 0.1);
+            color: var(--accent-red);
+            font-size: 0.85rem;
+            font-weight: 700;
+            padding: 6px 16px;
+            border-radius: 30px;
+            display: inline-block;
+            margin-bottom: 24px;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+
+        h1 {
+            font-size: 3.5rem;
+            line-height: 1.15;
+            color: var(--primary);
+            font-weight: 800;
+            margin-bottom: 24px;
+            letter-spacing: -1px;
+        }
+
+        h1 span {
+            background: linear-gradient(to right, var(--primary), var(--accent-red));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .hero-desc {
+            font-size: 1.15rem;
+            color: var(--text-light);
+            margin-bottom: 36px;
+            max-width: 580px;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 16px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 14px 28px;
+            border-radius: 6px;
+            font-weight: 600;
+            text-decoration: none;
+            transition: all 0.2s ease;
+        }
+
+        .btn-primary {
+            background-color: var(--primary);
+            color: var(--white);
+        }
+
+        .btn-primary:hover {
+            background-color: var(--accent-red);
+        }
+
+        .btn-secondary {
+            background-color: transparent;
+            color: var(--primary);
+            border: 2px solid var(--primary);
+        }
+
+        .btn-secondary:hover {
+            background-color: var(--bg-light);
+        }
+
+        .hero-image-box {
+            position: relative;
+            background: linear-gradient(135deg, #1E3A8A 0%, #0F172A 100%);
+            padding: 40px;
+            border-radius: 12px;
+            color: var(--white);
+            box-shadow: 0 20px 40px rgba(15, 23, 42, 0.1);
+        }
+
+        .hero-image-box h3 {
+            font-size: 1.5rem;
+            margin-bottom: 12px;
+            font-weight: 700;
+        }
+
+        .tagline-jp {
+            font-family: 'Noto Sans JP', sans-serif;
+            color: rgba(255, 255, 255, 0.7);
+            font-size: 0.95rem;
+            margin-bottom: 20px;
+        }
+
+        /* About Section (Personal Info & Credentials) */
+        #about {
+            padding: 100px 0;
+            background-color: var(--white);
+        }
+
+        .section-header {
+            max-width: 650px;
+            margin-bottom: 60px;
+        }
+
+        .section-header h2 {
+            font-size: 2.25rem;
+            color: var(--primary);
+            font-weight: 800;
+            margin-bottom: 16px;
+        }
+
+        .grid-about {
+            display: grid;
+            grid-template-columns: 1.2fr 0.8fr;
+            gap: 60px;
+        }
+
+        .about-text p {
+            font-size: 1.05rem;
+            color: var(--text-dark);
+            margin-bottom: 24px;
+        }
+
+        .highlight-box {
+            border-left: 4px solid var(--accent-red);
+            padding-left: 20px;
+            margin: 24px 0;
+            font-style: italic;
+            color: var(--text-light);
+        }
+
+        /* Sector Badges */
+        .sectors-container {
+            margin-top: 32px;
+        }
+
+        .sectors-container h4 {
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: var(--text-light);
+            margin-bottom: 16px;
+        }
+
+        .sector-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .tag {
+            background-color: var(--bg-light);
+            padding: 8px 16px;
+            border-radius: 4px;
+            font-size: 0.9rem;
+            font-weight: 600;
+            color: var(--primary);
+            border: 1px solid #E2E8F0;
+        }
+
+        /* Credentials Card */
+        .credentials-card {
+            background-color: var(--bg-light);
+            padding: 40px;
+            border-radius: 8px;
+            border: 1px solid #E2E8F0;
+        }
+
+        .credentials-card h3 {
+            font-size: 1.25rem;
+            margin-bottom: 24px;
+            color: var(--primary);
+            font-weight: 700;
+        }
+
+        .cred-item {
+            display: flex;
+            margin-bottom: 24px;
+        }
+
+        .cred-icon {
+            font-size: 1.5rem;
+            margin-right: 16px;
+            margin-top: 2px;
+        }
+
+        .cred-info h4 {
+            font-size: 1rem;
+            color: var(--primary);
+            font-weight: 700;
+            margin-bottom: 4px;
+        }
+
+        .cred-info p {
+            font-size: 0.9rem;
+            color: var(--text-light);
+        }
+
+        /* Services Section */
+        #services {
+            padding: 100px 0;
+            background-color: var(--bg-light);
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+        }
+
+        .service-card {
+            background-color: var(--white);
+            padding: 40px;
+            border-radius: 8px;
+            border: 1px solid #E2E8F0;
+            transition: all 0.3s ease;
+        }
+
+        .service-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(15, 23, 42, 0.05);
+            border-color: var(--accent-red);
+        }
+
+        .service-icon {
+            width: 48px;
+            height: 48px;
+            background-color: rgba(188, 27, 33, 0.08);
+            border-radius: 4px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--accent-red);
+            font-weight: 700;
+            font-size: 1.25rem;
+            margin-bottom: 24px;
+        }
+
+        .service-card h3 {
+            font-size: 1.25rem;
+            margin-bottom: 12px;
+            color: var(--primary);
+        }
+
+        .service-card p {
+            font-size: 0.95rem;
+            color: var(--text-light);
+        }
+
+        /* Contact Section */
+        #contact {
+            padding: 100px 0;
+            background-color: var(--primary);
+            color: var(--white);
+            text-align: center;
+        }
+
+        #contact h2 {
+            font-size: 2.25rem;
+            font-weight: 800;
+            margin-bottom: 16px;
+        }
+
+        #contact p {
+            color: #94A3B8;
+            max-width: 600px;
+            margin: 0 auto 40px auto;
+        }
+
+        .contact-details {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            flex-wrap: wrap;
+            margin-bottom: 40px;
+        }
+
+        .contact-method {
+            display: flex;
+            align-items: center;
+            font-size: 1.1rem;
+            font-weight: 600;
+        }
+
+        .contact-method span {
+            color: var(--accent-red);
+            margin-right: 12px;
+            font-size: 1.3rem;
+        }
+
+        .contact-method a {
+            color: var(--white);
+            text-decoration: none;
+            transition: color 0.2s ease;
+        }
+
+        .contact-method a:hover {
+            color: var(--accent-red);
+        }
+
+        /* Footer */
+        footer {
+            background-color: #0B0F19;
+            color: #64748B;
+            padding: 40px 0;
+            text-align: center;
+            font-size: 0.9rem;
+            border-top: 1px solid #1E293B;
+        }
+
+        /* Responsive Breakpoints */
+        @media (max-width: 992px) {
+            .hero-grid, .grid-about {
+                grid-template-columns: 1fr;
+                gap: 40px;
+            }
+            h1 {
+                font-size: 2.75rem;
+            }
+        }
+
+        @media (max-width: 600px) {
+            .nav-links {
+                display: none; /* Can be enhanced with mobile menu */
+            }
+            h1 {
+                font-size: 2.25rem;
+            }
+            .hero-buttons {
+                flex-direction: column;
+            }
+            .contact-details {
+                flex-direction: column;
+                gap: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation Header -->
+    <nav>
+        <div class="container nav-container">
+            <div class="logo">GOVIND <span>MUNDADA</span></div>
+            <div class="nav-links">
+                <a href="#about">About</a>
+                <a href="#services">Services</a>
+                <a href="#contact" class="nav-cta">Let's Connect</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header>
+        <div class="container hero-grid">
+            <div>
+                <span class="badge">India–Japan Business Consulting</span>
+                <h1>Bridging Indian & <br><span>Japanese Business</span></h1>
+                <p class="hero-desc">Expert consulting to help Indian and Japanese companies find the right partners, enter new markets, and do business together with confidence.</p>
+                <div class="hero-buttons">
+                    <a href="#contact" class="btn btn-primary">Schedule Consultation</a>
+                    <a href="#services" class="btn btn-secondary">Explore Services</a>
+                </div>
+            </div>
+            <div class="hero-image-box">
+                <h3>Global Trade Synergy</h3>
+                <p class="tagline-jp">日印ビジネス・コンサルティング</p>
+                <p style="font-size: 0.9rem; opacity: 0.8; line-height: 1.7;">Facilitating reliable connections, cross-border strategies, and regulatory transitions for long-term bilateral partnerships.</p>
+            </div>
+        </div>
+    </header>
+
+    <!-- About Section -->
+    <section id="about">
+        <div class="container">
+            <div class="section-header">
+                <h2>Meet Govind Mundada</h2>
+                <p style="color: var(--text-light); font-size: 1.1rem;">A Japanese market expert helping organizations navigate trade, culture, and market entry.</p>
+            </div>
+            
+            <div class="grid-about">
+                <div class="about-text">
+                    <p>Building successful partnerships between Japanese and Indian organizations requires more than translation; it requires a deep understanding of corporate psychology, operational philosophies, and sectoral nuances.</p>
+                    
+                    <p>With <strong>more than 5 years of professional experience</strong> in Japanese market strategy, I act as an advisory bridge to help businesses identify aligned partners, confidently structure deals, and seamlessly scale operations.</p>
+                    
+                    <div class="highlight-box">
+                        "Enabling trust, precision, and structural efficiency in Indo-Japan corporate transactions."
+                    </div>
+
+                    <!-- Sectors Handled -->
+                    <div class="sectors-container">
+                        <h4>Sectors Handled</h4>
+                        <div class="sector-tags">
+                            <span class="tag">Industrial</span>
+                            <span class="tag">Manufacturing</span>
+                            <span class="tag">Energy</span>
+                            <span class="tag">Automobiles</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Credentials Card -->
+                <div>
+                    <div class="credentials-card">
+                        <h3>Qualifications & Credentials</h3>
+                        
+                        <div class="cred-item">
+                            <div class="cred-icon">🎓</div>
+                            <div class="cred-info">
+                                <h4>M.Sc. in Energy Transition & Governance</h4>
+                                <p>Specialized focus on energy markets, international policy, and strategic transition frameworks.</p>
+                            </div>
+                        </div>
+
+                        <div class="cred-item">
+                            <div class="cred-icon">🇯🇵</div>
+                            <div class="cred-info">
+                                <h4>B.A. in Japanese & JLPT N1</h4>
+                                <p>Native-level linguistic mastery (N1) enabling top-tier, high-stakes negotiation.</p>
+                            </div>
+                        </div>
+
+                        <div class="cred-item">
+                            <div class="cred-icon">💼</div>
+                            <div class="cred-info">
+                                <h4>5+ Years of Experience</h4>
+                                <p>Navigating business cultures, finding stakeholders, and localizing cross-border strategies.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services">
+        <div class="container">
+            <div class="section-header" style="text-align: center; margin: 0 auto 60px auto;">
+                <h2>Core Consulting Services</h2>
+                <p style="color: var(--text-light); font-size: 1.1rem;">End-to-end support for successful cross-border business.</p>
+            </div>
+
+            <div class="services-grid">
+                <!-- Card 1 -->
+                <div class="service-card">
+                    <div class="service-icon">01</div>
+                    <h3>Market Entry Strategy</h3>
+                    <p>Tailored expansion roadmaps for Indian companies entering Japan and Japanese companies setting up physical or commercial footprints in India.</p>
+                </div>
+                <!-- Card 2 -->
+                <div class="service-card">
+                    <div class="service-icon">02</div>
+                    <h3>Business Matchmaking</h3>
+                    <p>Identifying and introducing the right corporate stakeholders, JV partners, and local vendors across both markets for robust deals that stick.</p>
+                </div>
+                <!-- Card 3 -->
+                <div class="service-card">
+                    <div class="service-icon">03</div>
+                    <h3>Negotiation Support</h3>
+                    <p>High-context cultural, strategic, and linguistic guidance to smooth over frictions and reach mutually prosperous agreements.</p>
+                </div>
+                <!-- Card 4 -->
+                <div class="service-card">
+                    <div class="service-icon">04</div>
+                    <h3>Legal & Compliance</h3>
+                    <p>Guidance through complex regulatory ecosystems, international compliance checks, and local government policies in both jurisdictions.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <div class="container">
+            <h2>Let's Build Together</h2>
+            <p>Looking to explore opportunities, secure partnerships, or translate complex regulatory compliance? Get in touch to discuss your objectives.</p>
+            
+            <div class="contact-details">
+                <div class="contact-method">
+                    <span>📞</span>
+                    <a href="tel:+918421902826">+91 84219 02826</a>
+                </div>
+                <div class="contact-method">
+                    <span>✉️</span>
+                    <a href="mailto:Govindmundada38@gmail.com">Govindmundada38@gmail.com</a>
+                </div>
+            </div>
+
+            <a href="mailto:Govindmundada38@gmail.com?subject=Inquiry%20-%20Indo-Japan%20Consulting" class="btn btn-primary" style="background-color: var(--accent-red);">Send Email Inquiry</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Govind Mundada. All Rights Reserved. | Pune, India</p>
+        </div>
+    </footer>
+
+</body>
+</html>s
