@@ -3,17 +3,17 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Govind Mundada | India–Japan Business Consulting</title>
-    <!-- Google Fonts for professional typography -->
+    <title>Kakehashi Advisory | Indo-Japan Strategic Consulting</title>
+    <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;700&family=Plus+Jakarta+Sans:wght@300;400;600;800&display=swap" rel="stylesheet">
     
     <style>
         :root {
-            --primary: #0F172A; /* Deep slate corporate primary */
-            --accent-red: #BC1B21; /* Crimson red accent */
-            --accent-blue: #1E3A8A; /* Trust blue */
+            --primary: #0F172A; /* Slate navy */
+            --accent-red: #BC1B21; /* Crimson red */
+            --accent-blue: #1E3A8A; /* Corporate trust blue */
             --text-dark: #1E293B;
             --text-light: #64748B;
             --bg-light: #F8FAFC;
@@ -33,7 +33,6 @@
             line-height: 1.6;
         }
 
-        /* Container helper */
         .container {
             max-width: 1140px;
             margin: 0 auto;
@@ -58,7 +57,7 @@
 
         .logo {
             font-weight: 800;
-            font-size: 1.25rem;
+            font-size: 1.35rem;
             color: var(--primary);
             text-transform: uppercase;
             letter-spacing: 0.5px;
@@ -68,11 +67,19 @@
             color: var(--accent-red);
         }
 
+        .logo-sub {
+            display: block;
+            font-size: 0.7rem;
+            color: var(--text-light);
+            letter-spacing: 1.5px;
+            font-weight: 600;
+        }
+
         .nav-links a {
             text-decoration: none;
             color: var(--text-dark);
             font-weight: 600;
-            margin-left: 24px;
+            margin-left: 28px;
             font-size: 0.95rem;
             transition: color 0.2s ease;
         }
@@ -84,7 +91,7 @@
         .nav-cta {
             background-color: var(--primary);
             color: var(--white) !important;
-            padding: 10px 20px;
+            padding: 10px 22px;
             border-radius: 4px;
             transition: background-color 0.2s ease !important;
         }
@@ -95,7 +102,7 @@
 
         /* Hero Section */
         header {
-            background: radial-gradient(circle at top right, rgba(188, 27, 33, 0.05), transparent), var(--white);
+            background: radial-gradient(circle at top right, rgba(188, 27, 33, 0.04), transparent), var(--white);
             padding: 100px 0 120px 0;
             border-bottom: 1px solid #E2E8F0;
         }
@@ -108,7 +115,7 @@
         }
 
         .badge {
-            background-color: rgba(188, 27, 33, 0.1);
+            background-color: rgba(188, 27, 33, 0.08);
             color: var(--accent-red);
             font-size: 0.85rem;
             font-weight: 700;
@@ -121,7 +128,7 @@
         }
 
         h1 {
-            font-size: 3.5rem;
+            font-size: 3.4rem;
             line-height: 1.15;
             color: var(--primary);
             font-weight: 800;
@@ -130,9 +137,7 @@
         }
 
         h1 span {
-            background: linear-gradient(to right, var(--primary), var(--accent-red));
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
+            color: var(--accent-red);
         }
 
         .hero-desc {
@@ -175,7 +180,7 @@
             background-color: var(--bg-light);
         }
 
-        .hero-image-box {
+        .hero-corporate-box {
             position: relative;
             background: linear-gradient(135deg, #1E3A8A 0%, #0F172A 100%);
             padding: 40px;
@@ -184,9 +189,9 @@
             box-shadow: 0 20px 40px rgba(15, 23, 42, 0.1);
         }
 
-        .hero-image-box h3 {
+        .hero-corporate-box h3 {
             font-size: 1.5rem;
-            margin-bottom: 12px;
+            margin-bottom: 8px;
             font-weight: 700;
         }
 
@@ -194,13 +199,72 @@
             font-family: 'Noto Sans JP', sans-serif;
             color: rgba(255, 255, 255, 0.7);
             font-size: 0.95rem;
-            margin-bottom: 20px;
+            margin-bottom: 24px;
         }
 
-        /* About Section (Personal Info & Credentials) */
-        #about {
+        .metrics-list {
+            list-style: none;
+            border-top: 1px solid rgba(255, 255, 255, 0.15);
+            padding-top: 20px;
+        }
+
+        .metrics-list li {
+            margin-bottom: 12px;
+            font-size: 0.95rem;
+            display: flex;
+            align-items: center;
+        }
+
+        .metrics-list li::before {
+            content: "✓";
+            color: #60A5FA;
+            font-weight: bold;
+            margin-right: 10px;
+        }
+
+        /* Sector Focus Banner */
+        .sector-banner {
+            background-color: var(--primary);
+            color: var(--white);
+            padding: 40px 0;
+        }
+
+        .sector-flex {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .sector-title {
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            color: #94A3B8;
+            font-weight: 700;
+        }
+
+        .sector-pills {
+            display: flex;
+            gap: 16px;
+            flex-wrap: wrap;
+        }
+
+        .sector-pill {
+            background-color: rgba(255, 255, 255, 0.08);
+            border: 1px solid rgba(255, 255, 255, 0.15);
+            padding: 8px 20px;
+            border-radius: 4px;
+            font-size: 0.95rem;
+            font-weight: 600;
+            color: var(--white);
+        }
+
+        /* Services Section */
+        #services {
             padding: 100px 0;
-            background-color: var(--white);
+            background-color: var(--bg-light);
         }
 
         .section-header {
@@ -215,102 +279,9 @@
             margin-bottom: 16px;
         }
 
-        .grid-about {
-            display: grid;
-            grid-template-columns: 1.2fr 0.8fr;
-            gap: 60px;
-        }
-
-        .about-text p {
-            font-size: 1.05rem;
-            color: var(--text-dark);
-            margin-bottom: 24px;
-        }
-
-        .highlight-box {
-            border-left: 4px solid var(--accent-red);
-            padding-left: 20px;
-            margin: 24px 0;
-            font-style: italic;
-            color: var(--text-light);
-        }
-
-        /* Sector Badges */
-        .sectors-container {
-            margin-top: 32px;
-        }
-
-        .sectors-container h4 {
-            font-size: 0.9rem;
-            text-transform: uppercase;
-            letter-spacing: 1px;
-            color: var(--text-light);
-            margin-bottom: 16px;
-        }
-
-        .sector-tags {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 12px;
-        }
-
-        .tag {
-            background-color: var(--bg-light);
-            padding: 8px 16px;
-            border-radius: 4px;
-            font-size: 0.9rem;
-            font-weight: 600;
-            color: var(--primary);
-            border: 1px solid #E2E8F0;
-        }
-
-        /* Credentials Card */
-        .credentials-card {
-            background-color: var(--bg-light);
-            padding: 40px;
-            border-radius: 8px;
-            border: 1px solid #E2E8F0;
-        }
-
-        .credentials-card h3 {
-            font-size: 1.25rem;
-            margin-bottom: 24px;
-            color: var(--primary);
-            font-weight: 700;
-        }
-
-        .cred-item {
-            display: flex;
-            margin-bottom: 24px;
-        }
-
-        .cred-icon {
-            font-size: 1.5rem;
-            margin-right: 16px;
-            margin-top: 2px;
-        }
-
-        .cred-info h4 {
-            font-size: 1rem;
-            color: var(--primary);
-            font-weight: 700;
-            margin-bottom: 4px;
-        }
-
-        .cred-info p {
-            font-size: 0.9rem;
-            color: var(--text-light);
-        }
-
-        /* Services Section */
-        #services {
-            padding: 100px 0;
-            background-color: var(--bg-light);
-        }
-
         .services-grid {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
             gap: 30px;
         }
 
@@ -324,7 +295,7 @@
 
         .service-card:hover {
             transform: translateY(-5px);
-            box-shadow: 0 10px 30px rgba(15, 23, 42, 0.05);
+            box-shadow: 0 10px 30px rgba(15, 23, 42, 0.06);
             border-color: var(--accent-red);
         }
 
@@ -337,8 +308,8 @@
             align-items: center;
             justify-content: center;
             color: var(--accent-red);
-            font-weight: 700;
-            font-size: 1.25rem;
+            font-weight: 800;
+            font-size: 1.1rem;
             margin-bottom: 24px;
         }
 
@@ -346,10 +317,91 @@
             font-size: 1.25rem;
             margin-bottom: 12px;
             color: var(--primary);
+            font-weight: 700;
         }
 
         .service-card p {
             font-size: 0.95rem;
+            color: var(--text-light);
+        }
+
+        /* Corporate Leadership / About Section */
+        #firm {
+            padding: 100px 0;
+            background-color: var(--white);
+        }
+
+        .grid-firm {
+            display: grid;
+            grid-template-columns: 1.1fr 0.9fr;
+            gap: 60px;
+            align-items: center;
+        }
+
+        .firm-text p {
+            font-size: 1.05rem;
+            color: var(--text-dark);
+            margin-bottom: 24px;
+        }
+
+        /* Executive Leadership Profile Box */
+        .leadership-card {
+            background-color: var(--bg-light);
+            border: 1px solid #E2E8F0;
+            border-radius: 12px;
+            padding: 36px;
+            position: relative;
+        }
+
+        .leadership-badge {
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            color: var(--accent-red);
+            font-weight: 800;
+            margin-bottom: 8px;
+            display: block;
+        }
+
+        .leadership-card h3 {
+            font-size: 1.5rem;
+            color: var(--primary);
+            font-weight: 800;
+        }
+
+        .leadership-title {
+            font-size: 0.95rem;
+            color: var(--text-light);
+            margin-bottom: 20px;
+            font-weight: 600;
+        }
+
+        .cred-list {
+            margin-top: 20px;
+            border-top: 1px solid #E2E8F0;
+            padding-top: 20px;
+        }
+
+        .cred-item {
+            display: flex;
+            align-items: flex-start;
+            margin-bottom: 16px;
+        }
+
+        .cred-icon {
+            font-size: 1.2rem;
+            margin-right: 12px;
+            line-height: 1;
+        }
+
+        .cred-info h4 {
+            font-size: 0.95rem;
+            color: var(--primary);
+            font-weight: 700;
+        }
+
+        .cred-info p {
+            font-size: 0.85rem;
             color: var(--text-light);
         }
 
@@ -414,20 +466,23 @@
             border-top: 1px solid #1E293B;
         }
 
-        /* Responsive Breakpoints */
         @media (max-width: 992px) {
-            .hero-grid, .grid-about {
+            .hero-grid, .grid-firm {
                 grid-template-columns: 1fr;
                 gap: 40px;
             }
             h1 {
                 font-size: 2.75rem;
             }
+            .sector-flex {
+                flex-direction: column;
+                align-items: flex-start;
+            }
         }
 
         @media (max-width: 600px) {
             .nav-links {
-                display: none; /* Can be enhanced with mobile menu */
+                display: none;
             }
             h1 {
                 font-size: 2.25rem;
@@ -444,14 +499,17 @@
 </head>
 <body>
 
-    <!-- Navigation Header -->
+    <!-- Corporate Navigation -->
     <nav>
         <div class="container nav-container">
-            <div class="logo">GOVIND <span>MUNDADA</span></div>
+            <div class="logo">
+                KAKEHASHI <span>ADVISORY</span>
+                <span class="logo-sub">INDO-JAPAN STRATEGIC CONSULTING</span>
+            </div>
             <div class="nav-links">
-                <a href="#about">About</a>
                 <a href="#services">Services</a>
-                <a href="#contact" class="nav-cta">Let's Connect</a>
+                <a href="#firm">About the Firm</a>
+                <a href="#contact" class="nav-cta">Inquiry</a>
             </div>
         </div>
     </nav>
@@ -460,82 +518,36 @@
     <header>
         <div class="container hero-grid">
             <div>
-                <span class="badge">India–Japan Business Consulting</span>
-                <h1>Bridging Indian & <br><span>Japanese Business</span></h1>
-                <p class="hero-desc">Expert consulting to help Indian and Japanese companies find the right partners, enter new markets, and do business together with confidence.</p>
+                <span class="badge">Cross-Border Business Advisory</span>
+                <h1>Bridging Indian & <span>Japanese Enterprise</span></h1>
+                <p class="hero-desc">Expert consulting helping Indian and Japanese companies navigate market entry, identify strategic partners, and execute cross-border deals with confidence.</p>
                 <div class="hero-buttons">
-                    <a href="#contact" class="btn btn-primary">Schedule Consultation</a>
-                    <a href="#services" class="btn btn-secondary">Explore Services</a>
+                    <a href="#contact" class="btn btn-primary">Schedule Advisory Call</a>
+                    <a href="#services" class="btn btn-secondary">Our Capabilities</a>
                 </div>
             </div>
-            <div class="hero-image-box">
-                <h3>Global Trade Synergy</h3>
-                <p class="tagline-jp">日印ビジネス・コンサルティング</p>
-                <p style="font-size: 0.9rem; opacity: 0.8; line-height: 1.7;">Facilitating reliable connections, cross-border strategies, and regulatory transitions for long-term bilateral partnerships.</p>
+            
+            <div class="hero-corporate-box">
+                <h3>Cross-Border Synergy</h3>
+                <p class="tagline-jp">架け橋アドバイザリー</p>
+                <ul class="metrics-list">
+                    <li>Market entry roadmaps for high-growth sectors</li>
+                    <li>N1 level executive deal negotiations</li>
+                    <li>Rigorous compliance & regulatory alignment</li>
+                    <li>In-depth stakeholder matchmaking</li>
+                </ul>
             </div>
         </div>
     </header>
 
-    <!-- About Section -->
-    <section id="about">
-        <div class="container">
-            <div class="section-header">
-                <h2>Meet Govind Mundada</h2>
-                <p style="color: var(--text-light); font-size: 1.1rem;">A Japanese market expert helping organizations navigate trade, culture, and market entry.</p>
-            </div>
-            
-            <div class="grid-about">
-                <div class="about-text">
-                    <p>Building successful partnerships between Japanese and Indian organizations requires more than translation; it requires a deep understanding of corporate psychology, operational philosophies, and sectoral nuances.</p>
-                    
-                    <p>With <strong>more than 5 years of professional experience</strong> in Japanese market strategy, I act as an advisory bridge to help businesses identify aligned partners, confidently structure deals, and seamlessly scale operations.</p>
-                    
-                    <div class="highlight-box">
-                        "Enabling trust, precision, and structural efficiency in Indo-Japan corporate transactions."
-                    </div>
-
-                    <!-- Sectors Handled -->
-                    <div class="sectors-container">
-                        <h4>Sectors Handled</h4>
-                        <div class="sector-tags">
-                            <span class="tag">Industrial</span>
-                            <span class="tag">Manufacturing</span>
-                            <span class="tag">Energy</span>
-                            <span class="tag">Automobiles</span>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Credentials Card -->
-                <div>
-                    <div class="credentials-card">
-                        <h3>Qualifications & Credentials</h3>
-                        
-                        <div class="cred-item">
-                            <div class="cred-icon">🎓</div>
-                            <div class="cred-info">
-                                <h4>M.Sc. in Energy Transition & Governance</h4>
-                                <p>Specialized focus on energy markets, international policy, and strategic transition frameworks.</p>
-                            </div>
-                        </div>
-
-                        <div class="cred-item">
-                            <div class="cred-icon">🇯🇵</div>
-                            <div class="cred-info">
-                                <h4>B.A. in Japanese & JLPT N1</h4>
-                                <p>Native-level linguistic mastery (N1) enabling top-tier, high-stakes negotiation.</p>
-                            </div>
-                        </div>
-
-                        <div class="cred-item">
-                            <div class="cred-icon">💼</div>
-                            <div class="cred-info">
-                                <h4>5+ Years of Experience</h4>
-                                <p>Navigating business cultures, finding stakeholders, and localizing cross-border strategies.</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
+    <!-- Industrial Focus Banner -->
+    <section class="sector-banner">
+        <div class="container sector-flex">
+            <div class="sector-title">Core Industry Expertise</div>
+            <div class="sector-pills">
+                <span class="sector-pill">Manufacturing</span>
+                <span class="sector-pill">Energy & Transition</span>
+                <span class="sector-pill">Automotive</span>
             </div>
         </div>
     </section>
@@ -543,35 +555,87 @@
     <!-- Services Section -->
     <section id="services">
         <div class="container">
-            <div class="section-header" style="text-align: center; margin: 0 auto 60px auto;">
-                <h2>Core Consulting Services</h2>
-                <p style="color: var(--text-light); font-size: 1.1rem;">End-to-end support for successful cross-border business.</p>
+            <div class="section-header">
+                <h2>Advisory Capabilities</h2>
+                <p style="color: var(--text-light); font-size: 1.1rem;">End-to-end strategic and operational support for cross-border expansion.</p>
             </div>
 
             <div class="services-grid">
-                <!-- Card 1 -->
                 <div class="service-card">
                     <div class="service-icon">01</div>
                     <h3>Market Entry Strategy</h3>
-                    <p>Tailored expansion roadmaps for Indian companies entering Japan and Japanese companies setting up physical or commercial footprints in India.</p>
+                    <p>Tailored roadmaps for Indian companies expanding into Japan and Japanese companies setting up commercial or manufacturing operations in India.</p>
                 </div>
-                <!-- Card 2 -->
+
                 <div class="service-card">
                     <div class="service-icon">02</div>
                     <h3>Business Matchmaking</h3>
-                    <p>Identifying and introducing the right corporate stakeholders, JV partners, and local vendors across both markets for robust deals that stick.</p>
+                    <p>Connecting aligned stakeholders, joint-venture partners, and local ecosystem leaders across both jurisdictions for sustainable partnerships.</p>
                 </div>
-                <!-- Card 3 -->
+
                 <div class="service-card">
                     <div class="service-icon">03</div>
                     <h3>Negotiation Support</h3>
-                    <p>High-context cultural, strategic, and linguistic guidance to smooth over frictions and reach mutually prosperous agreements.</p>
+                    <p>High-stakes cultural, strategic, and linguistic steering to eliminate friction, bridge boardroom expectations, and close complex agreements.</p>
                 </div>
-                <!-- Card 4 -->
+
                 <div class="service-card">
                     <div class="service-icon">04</div>
                     <h3>Legal & Compliance</h3>
-                    <p>Guidance through complex regulatory ecosystems, international compliance checks, and local government policies in both jurisdictions.</p>
+                    <p>Navigating cross-border regulatory frameworks, statutory compliance, and corporate governance requirements in both markets.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Firm & Executive Leadership Section -->
+    <section id="firm">
+        <div class="container">
+            <div class="grid-firm">
+                <div class="firm-text">
+                    <span class="badge">About The Firm</span>
+                    <h2 style="font-size: 2.25rem; color: var(--primary); font-weight: 800; margin-bottom: 20px;">Dedicated to Indo-Japan Economic Synergy</h2>
+                    
+                    <p>Kakehashi Advisory was founded on a singular core mission: to serve as a high-precision bridge (*Kakehashi*) between the industrial powerhouse of India and the technological excellence of Japan.</p>
+                    
+                    <p>Specializing in dismantling the cultural, regulatory, and linguistic barriers that frequently impede cross-border trade. By combining deep domain knowledge in heavy industry with native-level linguistic execution, our firm enables corporations to execute cross-border strategies with speed and structural clarity.</p>
+                </div>
+
+                <!-- Executive Leadership Profile -->
+                <div>
+                    <div class="leadership-card">
+                        <span class="leadership-badge">Executive Leadership</span>
+                        <h3>Govind Mundada</h3>
+                        <p class="leadership-title">Founder & Chief Executive Officer</p>
+                        
+                        <p style="font-size: 0.9rem; color: var(--text-dark);">Guiding the firm’s strategic vision and client advisory. Govind brings extensive specialized experience leading Japanese market initiatives across industrial, energy, and automotive corridors.</p>
+
+                        <div class="cred-list">
+                            <div class="cred-item">
+                                <div class="cred-icon">🎓</div>
+                                <div class="cred-info">
+                                    <h4>M.Sc. Energy Transition & Governance</h4>
+                                    <p>Advanced expertise in energy policy, trade, and sector transition.</p>
+                                </div>
+                            </div>
+
+                            <div class="cred-item">
+                                <div class="cred-icon">🇯🇵</div>
+                                <div class="cred-info">
+                                    <h4>B.A. Japanese & JLPT N1 Certified</h4>
+                                    <p>Highest level of professional Japanese linguistic mastery.</p>
+                                </div>
+                            </div>
+
+                            <div class="cred-item">
+                                <div class="cred-icon">💼</div>
+                                <div class="cred-info">
+                                    <h4>5+ Years Market Mastery</h4>
+                                    <p>Proven track record in cross-border trade facilitation.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
                 </div>
             </div>
         </div>
@@ -580,8 +644,8 @@
     <!-- Contact Section -->
     <section id="contact">
         <div class="container">
-            <h2>Let's Build Together</h2>
-            <p>Looking to explore opportunities, secure partnerships, or translate complex regulatory compliance? Get in touch to discuss your objectives.</p>
+            <h2>Initiate a Consultation</h2>
+            <p>Connect to discuss market feasibility, partner matchmaking, or strategic expansion opportunities.</p>
             
             <div class="contact-details">
                 <div class="contact-method">
@@ -594,16 +658,16 @@
                 </div>
             </div>
 
-            <a href="mailto:Govindmundada38@gmail.com?subject=Inquiry%20-%20Indo-Japan%20Consulting" class="btn btn-primary" style="background-color: var(--accent-red);">Send Email Inquiry</a>
+            <a href="mailto:Govindmundada38@gmail.com?subject=Inquiry%20-%20Kakehashi%20Advisory" class="btn btn-primary" style="background-color: var(--accent-red);">Submit Inquiry</a>
         </div>
     </section>
 
     <!-- Footer -->
     <footer>
         <div class="container">
-            <p>&copy; 2026 Govind Mundada. All Rights Reserved. | Pune, India</p>
+            <p>&copy; 2026 Kakehashi Advisory Services. All Rights Reserved. | Pune, India</p>
         </div>
     </footer>
 
 </body>
-</html>s
+</html>
